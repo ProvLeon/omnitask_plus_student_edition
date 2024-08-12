@@ -5,12 +5,12 @@
   "type": "module",
   "proxy": "http://127.0.0.1:9614",
   "scripts": {
-    "dev": "vite",
-    "build": "babel src --out-dir dist --extensions '.ts,.tsx' && vite build",
+    "dev": "node init && vite",
+    "build": "node init && babel src --out-dir dist --extensions '.ts,.tsx' && vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "start": "vite",
-    "start:prod": "serve -s dist"
+    "start": "node init && vite",
+    "start:prod": "node init && serve -s dist"
   },
   "dependencies": {
     "@cyntler/react-doc-viewer": "^1.14.1",
@@ -47,6 +47,7 @@
     "use-sound": "^4.0.1"
   },
   "devDependencies": {
+    "@babel/cli": "^7.24.8",
     "@babel/core": "^7.25.2",
     "@babel/preset-env": "^7.25.3",
     "@babel/preset-typescript": "^7.24.7",

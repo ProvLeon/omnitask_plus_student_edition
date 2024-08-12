@@ -47,6 +47,8 @@ from routes.files_route import bp as files_route_bp
 # from routes.chat_routes import chat_bp as chat_route_bp
 from routes.stream_chat_api import stream_chat_bp as stream_chat_api_bp
 from routes.passwordrecovery import bp as passwordrecovery_bp
+import utils.transport
+import utils.session
 app.register_blueprint(user_routes_bp)
 app.register_blueprint(task_routes_bp)
 app.register_blueprint(study_sessions_routes_bp)

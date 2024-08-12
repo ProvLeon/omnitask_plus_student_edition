@@ -41,9 +41,7 @@ omnitask_plus_backend/__pycache__/
 omnitask_plus_backend/*.py[cod]
 omnitask_plus_backend/*$py.class
 
-.vscode/
 
-.env
 # C extensions
 *.so
 
@@ -198,3 +196,8 @@ mvp_specification.docx
 
 omnitask_plus_backend/pyvenv.cfg
 .DS_Store
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules
